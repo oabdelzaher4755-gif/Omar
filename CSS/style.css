@@ -1,0 +1,496 @@
+/* =================== Navbar ===============================  */
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: red;
+}
+/* =================== Home Section ===============================  */
+#home{
+    background-image:url(../imgs/bg.jpg) ;
+    background-size: cover;
+    background-attachment: center 0;  
+}
+#home::before{
+    content: "";
+    background-color: black;
+    opacity: .65;
+    position: absolute;
+    top: 0; 
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+#home .content{
+    transform: translateY(15%);
+}
+#home h5{
+    font-size: 50px;
+    font-weight: 800;
+}
+#home h1::after{
+    font-weight: 400;
+    content: " |";
+    animation: text 6s infinite;
+}
+
+@keyframes text {
+                    /* ========= Larry Daniels ========= */
+     0%{
+       content: " |";
+    }
+    1%{
+        content: " L |";
+    }
+    2%{
+        content: " La |";
+    }
+    3%{
+        content: " Lar |";
+    }
+    4%{
+        content: " Larr |";
+    }
+    5%{
+        content: " Larry |";
+    }
+    6%{
+        content: " Larry  |";
+    }
+    7%{
+        content: " Larry D |";
+    }
+    8%{
+        content: " Larry Da |";
+    }
+     9%{
+        content: " Larry Dan |";
+    }
+     10%{
+       content: " Larry Dani |";
+    }
+    11%{
+        content: " Larry Danie |";
+    }
+    12%{
+        content: " Larry Daniel |";
+    }
+    13%{
+        content: " Larry Daniels |";
+    }
+    26%{
+        content: " Larry Daniels |";
+    }
+    27%{
+        content: " Larry Daniel |";
+    }
+    28%{
+        content: " Larry Danie |";
+    }
+    29%{
+        content: " Larry Dani |";
+    }
+    37%{
+        content: " Larry Dan |";
+    }
+    30%{
+        content: " Larry Da |";
+    }
+    31%{
+        content: " Larry D |";
+    }
+    32%{
+        content: " Larry  |";
+    }
+    33%{
+        content: " Larry |";
+    }
+    34%{
+        content: " Larr |";
+    }
+    35%{
+        content: " Lar |";
+    }
+    36%{
+        content: " La |";
+    }
+    37%{
+        content: " L |";
+    }
+    38%{
+       content: " |";
+    }
+                    /* ========= Designer ========= */
+    39%{
+        content: " D |";
+    }
+    40%{
+        content: " De |";
+    }
+    41%{
+        content: " Des |";
+    }
+    42%{
+        content: " Desi |";
+    }
+    43%{
+        content: " Desig |";
+    }
+    44%{
+        content: " Design |";
+    }
+    45%{
+        content: " Designe |";
+    }
+    46%{
+        content: " Designer |";
+    }
+     59%{
+        content: " Designer |";
+    }
+    
+    60%{
+        content: " Designe |";
+    }
+    61%{
+        content: " Design |";
+    }
+    62%{
+        content: " Desig |";
+    }
+    63%{
+        content: " Desi |";
+    }
+    64%{
+        content: " Des |";
+    }
+    65%{
+        content: " De |";
+    }
+    66%{
+        content: " D |";
+    }
+    67%{
+        content: "  |";
+    }
+                    /* ========= Developer ========= */
+    68%{
+        content: " D |";
+    }
+    69%{
+        content: " De |";
+    }
+    70%{
+        content: " Dev |";
+    }
+    71%{
+        content: " Deve |";
+    }
+    72%{
+        content: " Devel |";
+    }
+    73%{
+        content: " Develo |";
+    }
+    74%{
+        content: " Develop |";
+    }
+    75%{
+        content: " Develope |";
+    }
+    76%{
+        content: " Developer |";
+    }
+    89%{
+        content: " Developer |";
+    }
+    90%{
+        content: " Develope |";
+    }
+    91%{
+        content: " Develop |";
+    }
+    92%{
+        content: " Develo |";
+    }
+    93%{
+        content: " Devel |";
+    }
+    94%{
+        content: " Deve |";
+    }
+    95%{
+        content: " Dev |";
+    }
+    96%{
+        content: " De |";
+    }
+    97%{
+        content: " D |";
+    }
+    100%{
+        content: "  |" ;
+    }
+   
+}
+
+#home .icon-wrapper {
+    font-size: 14px;
+    width: 35px;
+    height: 35px;
+    background-color: rgba(0, 0, 0, 0.295);
+    cursor: pointer;
+}
+#home .icon-wrapper a{
+    color: white;
+}
+
+/* =================== About Section ===============================  */
+#about .about-content p:nth-of-type(1){
+    letter-spacing: 2px;
+}
+
+#about .img-wrapper{
+    padding: 0 0 0 30px;
+
+}
+#about .img-wrapper::after{
+    content:"" ;
+    width: 80%;
+    height: 80%;
+    position: absolute;
+    left: 0;
+    bottom: -30px;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    z-index: -999;
+}
+#about .progress{
+    height: 25px;
+    background-color: rgb(247, 244, 244);
+    box-shadow: 0px 5px 7px rgba(0, 0, 0, 0.13) inset;
+}
+#about .progress-bar {
+    padding-inline:10px ;
+    border-radius: 5px;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+    left: -80%;
+    animation: fill 1s forwards;
+
+    
+}
+
+@keyframes fill {
+    from {
+        
+        left: -80%;
+    }
+    to {
+        left: 0%;
+    }
+}
+#about .btn-dark:hover{
+    background-color: #fff;
+    color: #212529;
+    border-color: #212529;
+}
+
+/* =================== Services Section ===============================  */
+#services .icon-wrapper{
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+    transition: all .5s ease;
+}
+#services .service-card:hover .icon-wrapper{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+#services .service-card{
+    box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    
+}
+#services .service-card p{
+    color: #748182;
+}
+
+/* =================== Portfolio Section ===============================  */
+#Portfolio .nav-tabs .nav-link{
+    color: black;
+    border: none;
+    position: relative;
+    overflow:hidden ;
+    padding: 0;
+    margin-inline:20px ;
+    border-radius: 0;
+}
+#Portfolio .nav-tabs .nav-link:active:before{
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    animation: underline .5s;
+}
+@keyframes underline {
+    0%{
+        left: -60px;
+        bottom: 0;
+    }
+     100%{
+        left: 0px;
+        bottom: 0;
+    }
+}
+
+
+
+/* ==== */
+#Portfolio .img-layer{
+    background-color: rgba(255, 255, 255, 0.95);
+    top: 5px;
+    bottom: 5px;
+    left: 5px;
+    right:5px;
+    opacity: 0;
+    transform:translateY(10px) ;
+    transition: all .5s ;
+}
+#Portfolio .img-layer p{
+    transform: translatey(-20px);
+    transition: all .5s ;
+}
+#Portfolio .img-wrapper:hover .img-layer {
+    transform:translateY(0) ;
+    opacity: 1;
+}
+#Portfolio .img-wrapper:hover  .img-layer p{
+    transform:translateY(0) ;
+}
+#Portfolio .icon-wrapper {
+    background-color: black;
+    width: 30px;
+    height: 30px;
+}
+#Portfolio .icon-wrapper a{
+    color: rgb(255, 255, 255);
+}
+#Portfolio .icon-wrapper:hover {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+#Portfolio .icon-wrapper:hover a{
+    color: rgb(0, 0, 0);
+}
+
+/* =================== Testimonials Section ===============================  */
+#testimonials .text-b{
+    font-size: 12px;
+}
+.carousel-indicators [data-bs-target] {
+    background-color: rgb(134,151,145);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+/* =================== counter Section ===============================  */
+#counter .counter-card p{
+    color: #748182;
+}
+/* =================== Our-Team Section ===============================  */
+#Our-Team .card-body{
+   background-color: rgb(91,91,91);
+}
+#Our-Team .img-layer{
+    height: 97%;
+    background-color: rgba(255, 255, 255, 0.95);
+    top: 5px;
+    left: 5px;
+    right:5px;
+    opacity: 0;
+    transition: all .5s ;
+    cursor: pointer;
+    transform: rotatey(180deg) scale(.5,.5);
+}
+#Our-Team .img-wrapper:hover .img-layer {
+    transform: rotatey(0) scale(1);
+    opacity: 1;
+}
+#Our-Team .img-wrapper img {
+    transition: all .4s ease-in-out;
+}
+#Our-Team .img-wrapper:hover img {
+    scale: 1.2;
+}
+#Our-Team .card:hover .img-layer{
+    transform: rotatey(0) scale(1);
+    opacity: 1;
+    
+}
+
+#Our-Team .icon-wrapper {
+    background-color: black;
+    width: 40px;
+    height: 40px;
+}
+#Our-Team .icon-wrapper a{
+    color: rgb(255, 255, 255);
+}
+#Our-Team .icon-wrapper:hover {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+#Our-Team .icon-wrapper:hover a{
+    color: rgb(0, 0, 0);
+}
+
+/* =================== contact-us Section ===============================  */
+#contact-us .icon-wrapper{
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .5s ease;
+    background-color: #f4f4f4;
+}
+#contact-us .icon-wrapper:hover {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+#contact-us .contact-us-card p{
+    color: #748182;
+}
+.form-control{
+    background-color: #f4f4f4;
+    border: none;
+}
+.form-control:focus {
+    color: var(--bs-body-color);
+    background-color: #f4f4f4;
+    border:none;
+    outline: 0;
+    box-shadow: none;
+    border-radius: 5px;
+}
+#contact-us .btn-dark:hover{
+    background-color: #fff;
+    color: #212529;
+    border-color: #212529;
+}
+
+/* =================== footer Section ===============================  */
+.footer{
+    height: 90px;
+    background-color: rgb(28,28,28);
+    color: #748182;
+}
+
+
